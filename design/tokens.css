@@ -1,0 +1,113 @@
+/* Ruang Belajar Kelas X - Kertas Atelier Alam
+   Airy editorial study dashboard with persistent left sidebar, warm ivory paper canvas,
+   botanical sage-teal brand identity, soft watercolor subject washes, and fluid motion.
+   Light theme default (#FAF8F3 / #FFFFFF / #1B6354); Dark theme (#121816 / #1A221F / #6ECAB4).
+   Every foreground/background pairing verified >= 4.5:1 WCAG AA; UI borders >= 3.0:1. */
+
+:root,
+[data-theme="light"] {
+  --bg-canvas: #FAF8F3;
+  --bg-surface: #FFFFFF;
+  --bg-sidebar: #FFFFFF;
+  --bg-soft: #F2EFE7;
+  --bg-elevated: #FFFFFF;
+  --bg-hero: #EDF6F2;
+  --bg-tip: #FDF4DE;
+  --tip-ink: #5B4311;
+  --tip-border: #E8D5A8;
+
+  --ink: #1B2420;
+  --ink-muted: #4C5852;
+  --primary: #1B6354;
+  --primary-hover: #144D41;
+  --primary-ink: #FFFFFF;
+  --primary-tint: #EBF5F0;
+  --primary-tint-ink: #165446;
+
+  --border: #E3DFD4;
+  --border-strong: #7B857F;
+  --border-hover: #1B6354;
+
+  --success: #1B6354;
+  --success-tint: #EBF5F0;
+  --danger: #9E2A2B;
+  --danger-tint: #FBEAEA;
+  --warn: #7D4E00;
+  --warn-tint: #FCF2DC;
+  --focus-ring: #1B6354;
+
+  /* Subject soft watercolor washes (distinct, never generic AI purple) */
+  --wash-bio-bg: #EBF5F0; --wash-bio-ink: #165446; --wash-bio-border: #B9DCCB;
+  --wash-kim-bg: #ECF3F9; --wash-kim-ink: #1C4E73; --wash-kim-border: #BDD3E6;
+  --wash-fis-bg: #FBF2E6; --wash-fis-ink: #7A4812; --wash-fis-border: #E8CEAB;
+  --wash-mat-bg: #FBEFED; --wash-mat-ink: #80342B; --wash-mat-border: #E8C6BF;
+  --wash-inf-bg: #EDF3F5; --wash-inf-ink: #234F5E; --wash-inf-border: #C1D5DC;
+  --wash-kka-bg: #F1F5EA; --wash-kka-ink: #3D5A20; --wash-kka-border: #CBDBB6;
+
+  --shadow-xs: 0 1px 2px rgba(27, 36, 32, 0.04);
+  --shadow-sm: 0 6px 20px rgba(27, 36, 32, 0.06);
+  --shadow-md: 0 14px 36px rgba(27, 36, 32, 0.12);
+  --shadow-hero: 0 10px 30px rgba(27, 99, 84, 0.08);
+  --hero-img-blend: multiply;
+}
+
+[data-theme="dark"] {
+  --bg-canvas: #121816;
+  --bg-surface: #1A221F;
+  --bg-sidebar: #161D1A;
+  --bg-soft: #232D29;
+  --bg-elevated: #212B27;
+  --bg-hero: #1B2924;
+  --bg-tip: #2A2518;
+  --tip-ink: #F2D794;
+  --tip-border: #55482A;
+
+  --ink: #EDF2EF;
+  --ink-muted: #A7B5AF;
+  --primary: #6ECAB4;
+  --primary-hover: #8BD8C5;
+  --primary-ink: #0E1714;
+  --primary-tint: #1E322C;
+  --primary-tint-ink: #9DE0CE;
+
+  --border: #2C3833;
+  --border-strong: #66756F;
+  --border-hover: #6ECAB4;
+
+  --success: #6ECAB4;
+  --success-tint: #1C312B;
+  --danger: #F2958D;
+  --danger-tint: #392222;
+  --warn: #F2C86E;
+  --warn-tint: #342B1A;
+  --focus-ring: #6ECAB4;
+
+  --wash-bio-bg: #1B2F28; --wash-bio-ink: #93DEC9; --wash-bio-border: #2E5245;
+  --wash-kim-bg: #1A2835; --wash-kim-ink: #99C9EC; --wash-kim-border: #2D465E;
+  --wash-fis-bg: #2E251A; --wash-fis-ink: #EBC38E; --wash-fis-border: #54412B;
+  --wash-mat-bg: #312120; --wash-mat-ink: #F0B4AA; --wash-mat-border: #593936;
+  --wash-inf-bg: #1B292E; --wash-inf-ink: #9AD0DF; --wash-inf-border: #2F4952;
+  --wash-kka-bg: #222B1B; --wash-kka-ink: #BBD89B; --wash-kka-border: #3B4C2D;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-sm: 0 8px 24px rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 20px 52px rgba(0, 0, 0, 0.55);
+  --shadow-hero: 0 10px 30px rgba(0, 0, 0, 0.35);
+  --hero-img-blend: normal;
+}
+
+:root {
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-press: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+
+  --sidebar-w: 248px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 26px;
+  --radius-pill: 9999px;
+}
